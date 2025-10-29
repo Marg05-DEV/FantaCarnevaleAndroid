@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#1B1811</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#7C0A01</color>
+    <color name="red_variant">#3D0C01</color>
+    <color name="red_container">#540D02</color>
+    <color name="gold">#CC9901</color>
+    <color name="gold_variant">#DAA520</color>
+    <color name="gold_container">#DEA50A</color>
+    <color name="orange">#E65100</color>
+    <color name="test">#22E600</color>
+    <color name="light_grey">#F4F4F4</color>
+    <color name="dark_grey">#3C3C3C</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+    <color name="chip_positive">#4CAF50</color>
+    <color name="chip_negative">#F44336</color>
+</resources>

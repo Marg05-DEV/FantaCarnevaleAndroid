@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fantacarnevale_navigation"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.fantacarnevale.fragments.HomeFragment"
+        android:label="HomeFragment" >
+        <action
+            android:id="@+id/action_homeFragment_to_superRankingFragment"
+            app:destination="@id/superRankingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/infoFragment"
+        android:name="com.example.fantacarnevale.fragments.InfoFragment"
+        android:label="InfoFragment" />
+    <fragment
+        android:id="@+id/legheFragment"
+        android:name="com.example.fantacarnevale.fragments.LegheFragment"
+        android:label="LegheFragment" >
+        <action
+            android:id="@+id/action_legheFragment_to_legaInfoFragment"
+            app:destination="@id/legaInfoFragment" />
+        <action
+            android:id="@+id/action_legheFragment_to_searchLegaFragment"
+            app:destination="@id/searchLegaFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/userFragment"
+        android:name="com.example.fantacarnevale.fragments.UserFragment"
+        android:label="UserFragment" />
+    <fragment
+        android:id="@+id/squadraFragment"
+        android:name="com.example.fantacarnevale.fragments.SquadraFragment"
+        android:label="SquadraFragment" />
+    <fragment
+        android:id="@+id/superRankingFragment"
+        android:name="com.example.fantacarnevale.fragments.SuperRankingFragment"
+        android:label="SuperRankingFragment" />
+    <fragment
+        android:id="@+id/legaInfoFragment"
+        android:name="com.example.fantacarnevale.fragments.LegaInfoFragment"
+        android:label="LegaInfoFragment" >
+        <argument
+            android:name="selected_lega"
+            app:argType="com.example.fantacarnevale.models.Lega" />
+    </fragment>
+    <fragment
+        android:id="@+id/searchLegaFragment"
+        android:name="com.example.fantacarnevale.fragments.SearchLegaFragment"
+        android:label="SearchLegaFragment" >
+        <action
+            android:id="@+id/action_searchLegaFragment_to_legaInfoFragment"
+            app:destination="@id/legaInfoFragment" />
+    </fragment>
+</navigation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+             android:id="@+id/info_navigation"
+             app:startDestination="@id/regolamentoInfoFragment">
+
+    <fragment
+        android:id="@+id/regolamentoInfoFragment"
+        android:name="com.example.fantacarnevale.fragments.RegolamentoInfoFragment"
+        android:label="RegolamentoInfoFragment" />
+
+    <fragment
+        android:id="@+id/bonusMalusInfoFragment"
+        android:name="com.example.fantacarnevale.fragments.BonusMalusInfoFragment"
+        android:label="BonusMalusInfoFragment" />
+
+    <fragment
+        android:id="@+id/carnevaleInfoFragment"
+        android:name="com.example.fantacarnevale.fragments.CarnevaleInfoFragment"
+        android:label="CarnevaleInfoFragment" />
+
+</navigation>

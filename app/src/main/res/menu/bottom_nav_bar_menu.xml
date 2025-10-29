@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/squadraFragment"
+        android:icon="@drawable/ic_round_shield_24"
+        android:title="@string/team"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/legheFragment"
+        android:icon="@drawable/ic_round_groups_24"
+        android:title="@string/leghe"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_round_home_24"
+        android:title="@string/home"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/infoFragment"
+        android:icon="@drawable/ic_round_menu_book_24"
+        android:title="@string/regole"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/userFragment"
+        android:icon="@drawable/ic_round_person_24"
+        android:title="@string/profile"
+        app:showAsAction="ifRoom" />
+</menu>

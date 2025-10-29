@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FantaCarnevale" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorPrimaryVariant">@color/gold_variant</item>
+        <item name="colorPrimaryContainer">@color/gold_container</item>
+        <item name="colorPrimaryInverse">@color/red_container</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorOnPrimaryFixedVariant">@color/black</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+
+        <item name="colorSecondary">@color/red</item>
+        <item name="colorSecondaryVariant">@color/red_variant</item>
+        <item name="colorSecondaryContainer">@color/gold_container</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+
+        <item name="background">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/light_grey</item>
+        <item name="colorSurfaceInverse">@color/gold</item>
+        <item name="colorSurfaceContainer">@color/gold</item>
+        <item name="colorOnBackground">@color/black</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorOnSurfaceInverse">@color/black</item>
+
+        <item name="colorError">@color/orange</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorAccent">@color/black</item>
+
+        <item name="boxStrokeColor">@color/red</item>
+        <item name="hintTextColor">@color/red</item>
+        <item name="android:textColorPrimary">@color/black</item>
+
+        <!-- font item -->
+        <item name="fontFamily">@font/roboto_condensed</item>
+    </style>
+
+    <style name="Theme.FantaCarnevale" parent="Base.Theme.FantaCarnevale" />
+</resources>

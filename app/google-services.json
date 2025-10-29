@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "821641783386",
+    "project_id": "progettoprogmobile-eee34",
+    "storage_bucket": "progettoprogmobile-eee34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821641783386:android:08540ae2bb34e5044dd063",
+        "android_client_info": {
+          "package_name": "com.example.fantacarnevale"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "821641783386-gl1clau64k9eq309e20its99vgllqejm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fantacarnevale",
+            "certificate_hash": "6eba33c10c5c36c0dfbf6c4e8978c8075c257cb8"
+          }
+        },
+        {
+          "client_id": "821641783386-lcpf4abheqgro25t4vr09tghdqvodfu7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHhQmrjoKHek864wuP3soMdZapyIlxR-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "821641783386-lcpf4abheqgro25t4vr09tghdqvodfu7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821641783386:android:6726c5d510bb0d094dd063",
+        "android_client_info": {
+          "package_name": "com.example.projprogmobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "821641783386-lcpf4abheqgro25t4vr09tghdqvodfu7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHhQmrjoKHek864wuP3soMdZapyIlxR-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "821641783386-lcpf4abheqgro25t4vr09tghdqvodfu7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name" translatable="false">FantaCarnevale</string>
+    <string name="leghe">Leghe</string>
+    <string name="regole">Regolamento</string>
+    <string name="home">Home</string>
+    <string name="profile">Profilo</string>
+    <string name="my_profile">Il mio profilo</string>
+    <string name="team">Squadra</string>
+    <string name="logout">Logout</string>
+    <string name="welcom">Benvenuta/o</string>
+    <string name="nickname">Nome Utente</string>
+    <string name="email">Email</string>
+    <string name="bonus_malus">Bonus &amp; Malus</string>
+    <string name="info_carnevale">Info Carnevale</string>
+    <string name="modifica">Modifica</string>
+    <string name="confirm">Conferma</string>
+    <string name="ask_nickname">Inserisci il tuo nome utente (gli altri utenti vedranno questo nome)</string>
+    <string name="tutorial_exit">Esci dal Tutorial</string>
+    <string name="rank">#%X</string>
+    <string name="points">%1$.2f pt.</string>
+    <string name="primo">#1</string>
+    <string name="secondo">#2</string>
+    <string name="terzo">#3</string>
+    <string name="general_rank">Classifica Generale</string>
+    <string name="go_back">Indietro</string>
+    <string name="add_gruppo">Aggiungi alla squadra</string>
+    <string name="edit">Modifica</string>
+    <string name="remove">Rimuovi</string>
+    <string name="membri">%X membri</string>
+    <string name="esci">Esci dalla lega</string>
+    <string name="unisciti">Unisciti alla lega</string>
+    <string name="terminato">Terminato</string>
+    <string name="assegnato">Assegnato</string>
+    <string name="timer">%02dg %02dh:%02dm:%02ds</string>
+    <string name="percentuale">%.2f%%"</string>
+    <string name="esci_lega_msg">Sei sicuro di voler uscire dalla lega?</string>
+    <string name="nome_gruppo_hint">Nome del gruppo</string>
+    <string name="add_points">Assegna bonus/malus</string>
+    <string name="regola_hint">Nuova regola</string>
+    <string name="titolo">Titolo</string>
+    <string name="testo">Testo</string>
+    <string name="punti">Punti</string>
+    <string name="nome">Nome</string>
+    <string name="cod_invito">Codice invito</string>
+    <string name="puntata">Pronostica</string>
+    <string name="assegna">Assegna vincitore</string>
+    <string name="domanda">Domanda</string>
+    <string name="fine_previsione">Fine previsione</string>
+    <string name="opzione_template">Opzione %1$d</string>
+
+
+
+
+</resources>
